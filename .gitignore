@@ -1,0 +1,39 @@
+# Ignorar pastas do sistema
+Desktop/
+Documents/
+Downloads/
+Favorites/
+Music/
+Pictures/
+Videos/
+Saved Games/
+Searches/
+Contacts/
+Links/
+Microsoft/
+OneDrive - EBSERH/
+AppData/
+
+# Ignorar arquivos do Windows
+NTUSER.DAT
+ntuser.dat.LOG1
+ntuser.dat.LOG2
+ntuser.ini
+
+# Ignorar configurações locais
+.vscode/
+.streamlit/
+.matplotlib/
+
+# Ignorar qualquer arquivo temporário
+*.log
+*.tmp
+
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+.DS_Store
